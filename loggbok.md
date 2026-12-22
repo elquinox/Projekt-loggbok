@@ -50,7 +50,8 @@ Jag har uppdaterat frontend så att produktbilder visas med hjälp av det nya at
 
 ### Product-service endpoint & detaljvy för produkt
 
-Jag skapade en detaljsida för produkt som ska visas vid klick på produktkort
+Jag skapade en detaljsida för produkt som ska visas vid klick på produktkort. Detta genom att lägga till en länk på produktkorten till en endpoint med en produkts id. 
+Jag uppdaterade även testet för produktkort med den nya implementationen
 
 ## Sprint 6 vecka 43
 
