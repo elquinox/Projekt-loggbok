@@ -50,8 +50,8 @@ Jag har uppdaterat frontend så att produktbilder visas med hjälp av det nya at
 
 ### Product-service endpoint & detaljvy för produkt
 
-Jag skapade en detaljsida för produkt som ska visas vid klick på produktkort. Detta genom att lägga till en länk på produktkorten till en endpoint med en produkts id. 
-Jag uppdaterade även testet för produktkort med den nya implementationen
+Jag skapade en detaljsida, ProductDetailPage.tsx, för att visa en enskild produkt vid klick på produktkort, genom en react router-länk jag lade till på produktkort-sidan. Jag konfigurerade routen i App.tsx med path:en "/products/:id", en endpoint som hämtar en produkt utifrån id. I ProductService.ts implementerade jag en get-funktion för att hämta produkt utifrån id från projektets backend, med felhantering utifrån olika statuskoder
+Jag uppdaterade även testet för produktkort med den nya implementationen.
 
 ## Sprint 6 vecka 43
 
